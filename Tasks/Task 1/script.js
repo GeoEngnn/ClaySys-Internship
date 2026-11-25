@@ -56,7 +56,7 @@ requestForm.addEventListener("submit", async function(event) {
             body: JSON.stringify(requestData)
         });
 
-        if (!response.ok) {
+        if (!response.ok){ // !response.ok is a boolean value  
             throw new Error("Failed to submit request");
         }
 
