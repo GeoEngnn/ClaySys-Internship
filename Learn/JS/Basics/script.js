@@ -317,3 +317,95 @@
 
 
 
+// const nums=[23,34,67]
+
+// // const newArr = nums.map((v) => {
+// //     return v*2
+// // });
+
+// // console.log(newArr)
+
+
+// const num=[23,34,67]
+
+// const nuArr = nums.forEach((v) => {
+//     return v*2
+// });
+
+// console.log(nuArr)
+
+
+
+
+// const arr =[1,2,3,4,5]
+
+// const Maparr =arr.map((val) => {
+//     if (val % 2 == 0){
+//         return val
+//     }
+//     return 0
+// });
+// console.log(Maparr)
+
+// const filterArr = arr.filter((val) => {
+//     if (val % 2 == 0){
+//         return val
+//     }
+// });
+// console.log(filterArr)
+
+
+
+
+
+
+// const redArr = arr.reduce((prev,curr) =>{
+//     if (prev > curr) {
+//         return prev
+//     }
+//     return curr
+// });
+// console.log(redArr)
+
+
+// const output = arr.reduce((acc,curr) =>{
+//     if (curr in acc){
+//         acc[curr] += 1
+//     }
+//     else{
+//     acc[curr] = 1
+//     }
+//     return acc 
+// },{});
+// console.log(output)
+
+
+// const marks = [87,93,64,99,86]
+
+// const res = marks.filter((mark) => {
+//     if (mark >= 90){
+//         return mark
+//     }
+// });
+// console.log(res)
+
+// let n = Number(prompt('Enter the number:'))
+
+// let arr =[];
+
+// for (let i =1 ;i<=n ;i++){
+//     arr.push(i)
+// }
+// console.log(arr)
+
+
+// const add =arr.reduce((acc,curr) =>{
+//     return acc + curr 
+// },0);
+// console.log(add)
+
+
+// const mul =arr.reduce((acc,curr)=>{
+//     return acc *curr 
+// },1);
+// console.log(mul)
