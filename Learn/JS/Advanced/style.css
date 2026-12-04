@@ -1,0 +1,13 @@
+button{
+    color: black;
+    background-color: antiquewhite;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
