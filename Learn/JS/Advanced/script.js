@@ -139,3 +139,169 @@
 // }
 
 // let admin = new Admin();
+
+
+// function hello(){
+//     console.log('hello');
+// }
+// hello();
+
+
+// setTimeout(hello,4000);
+
+// setTimeout(()=>{
+//     console.log("hello!");
+// },4000);
+
+
+// function sums (a,b) {
+//     console.log(a+b);
+// }
+
+// function calculator (a,b,sumCall) {
+//     sumCall(a,b);
+// }
+// calculator(2,3,sums);
+
+// const sum =() =>{
+//     console.log('hello!')
+// }
+// setTimeout(sum,4000)
+
+
+
+// function getData(dataId,getNextdata){
+
+//     setTimeout(()=>{
+//         console.log(dataId+" "+"is the data")
+//         if (getNextdata){
+//             getNextdata();
+//         }
+//     },2000)
+// }
+
+// getData(1,()=>{
+//     console.log('getting next data')
+//     getData(2,()=>{
+//     console.log('getting next data')
+//     getData(3,()=>{
+//     console.log('getting next data')
+//     getData(4,()=>{
+//         console.log('got all the data')
+//     })
+//     })
+// })
+// })
+    
+// let a=12
+// let b =3
+
+// let promise = new Promise((resolve,reject) =>{
+//     console.log("trying promise")
+    
+//     try{
+//         console.log(a+c)
+//     }
+//     catch(err){
+//         console.log(err)
+//     }
+//     if (err){
+//         reject(err)
+//     }
+//     else{
+//         resolve('sucess')
+//     }
+// });
+
+
+
+
+
+
+
+
+// function getData(dataId) {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (dataId) {
+//                 console.log('data', dataId);
+//                 resolve("success");
+//             }
+//             else {
+//                 reject('failed');
+//             }
+//         }, 5000);
+//     });
+// }
+
+// let promise = getData(456);
+// console.log("A Promise object is created immediately.")
+
+// promise.then((res) => {
+//     console.log('req', res);
+//     new_promise=getData(123);
+//     new_promise.then((res) => {
+//     console.log('req', res);
+
+//     });
+// });
+
+// promise.catch((err) => {
+//     console.log('req', err);
+// });
+
+
+// console.log("Waiting to know req was sucess or failure")
+
+
+
+
+// function api() {
+//     return new Promise((resolve,reject)=>{
+//     setTimeout(()=>{
+//         console.log("Weather Data");
+//         resolve('Data feteched')
+//     },3000)
+//     })
+// }
+
+// async function getWeatherdata(){
+//     await api();
+//     console.log('Here is your data!..')
+// }
+
+// getWeatherdata();
+
+
+
+
+
+
+
+
+
+
+
+
+function getData(data){
+    return new Promise((resolve,reject)=>{
+        setTimeout(()=>{
+            if (data){
+                resolve("sucess")
+                console.log("data:",data)
+            }
+            else{
+                reject("failure")
+            }
+        },3000);
+    });
+}
+
+(async () =>{
+const p1 = await getData(123);
+console.log(p1)
+const p2 = await getData(345);
+console.log(p2)
+const p3 = await getData();
+console.log(p3)
+}) () ;

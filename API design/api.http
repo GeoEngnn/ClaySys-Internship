@@ -3,3 +3,15 @@ GET http://localhost:5110/games
 
 ###
 GET http://localhost:5110/games/1
+
+
+###
+POST http://localhost:5110/games
+Content-Type: application/json
+
+{
+  "name": "Elden Ring",
+  "genre": "RPG",
+  "price": 60,
+  "realseDate": "2022-02-25"
+}
